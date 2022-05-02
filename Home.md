@@ -9,7 +9,8 @@ Joshua Paino <br>
 Justin Mar
 
 ## User Guide
-Upon landing at the homepage, either sign up or log in with your username and password. <br>
+
+Upon landing at the homepage, either sign up or log in with your username and password. 
 
 
 ### Dashboard
@@ -47,6 +48,14 @@ On the sidebar, click _Categories_ to drop down a list of _Social_, _Retail_, _E
 
 In the password generator, you can select a length and if the generated password should contain lower case letters, upper case letters, numbers, and/or symbols.
 
+### 2fa Authentication
+After logging into your account, you can go to the _2fa Settings_ and follow the steps as outlined there or in the image below to enable 2fa for your account.
+
+<img src="https://github.com/FastPass-Devs/FastPass/blob/master/doc/2fa.png">
+
+
+After enabling your account, use the 2fa login tab to log in to your account.
+<img src="https://github.com/FastPass-Devs/FastPass/blob/master/doc/2fa-login.png">
 
 ## Disclaimer
 FastPass employs the use of SHA-256 to store passwords, but doesn't use zero-knowledge proof to connect the client and server.
