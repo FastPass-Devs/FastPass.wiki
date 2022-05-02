@@ -35,3 +35,21 @@ To download your login information, click the _Download List_ button on the dash
 ### Edit Login Information
 <img src="https://github.com/FastPass-Devs/FastPass/blob/master/doc/edit-login.png">
 
+Here you can change the login information.
+
+### Sort by Cateogry
+<img src="https://github.com/FastPass-Devs/FastPass/blob/master/doc/category.png">
+
+On the sidebar, click _Categories_ to drop down a list of _Social_, _Retail_, _Entertainment_, and _Miscellaneous_. Click on one to filter your login information by that category. The above image is an example of filtering by the _Social_ category.
+
+### Password Generator
+<img src="https://github.com/FastPass-Devs/FastPass/blob/master/doc/generate-password.png">
+
+In the password generator, you can select a length and if the generated password should contain lower case letters, upper case letters, numbers, and/or symbols.
+
+
+## Disclaimer
+FastPass employs the use of SHA-256 to store passwords, but doesn't use zero-knowledge proof to connect the client and server.
+
+## License
+Click [here](https://github.com/FastPass-Devs/FastPass/blob/master/LICENSE) to view the license
